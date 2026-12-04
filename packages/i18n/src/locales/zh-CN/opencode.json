@@ -1,0 +1,16 @@
+{
+  "opencode.api.title": "API",
+  "opencode.api.subtitle": "密钥只保存在本机。",
+  "opencode.api.baseUrl": "基础 URL",
+  "opencode.api.apiKey": "API 密钥",
+  "opencode.api.apiKeyOptional": "可选",
+  "opencode.api.model": "模型",
+  "opencode.api.modelOptional": "可选",
+  "opencode.api.showKey": "显示",
+  "opencode.api.hideKey": "隐藏",
+  "opencode.api.save": "保存",
+  "opencode.api.ready": "已配置",
+  "opencode.api.saveFailed": "保存失败，请重试。",
+  "opencode.api.neededTitle": "配置 API",
+  "opencode.api.neededBody": "请填写以 /v1 结尾的基础 URL。"
+}

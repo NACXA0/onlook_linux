@@ -1,0 +1,9 @@
+# Allow Chromium's unprivileged user-namespace sandbox on Ubuntu 24.04+/26.04
+# (kernel.apparmor_restrict_unprivileged_userns=1). Same pattern as Chrome / VS Code / Signal.
+abi <abi/4.0>,
+include <tunables/global>
+
+profile onlook-linux /opt/OnlookLinux/onlook-linux flags=(unconfined) {
+  userns,
+  include if exists <local/onlook-linux>
+}

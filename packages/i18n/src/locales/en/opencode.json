@@ -1,0 +1,16 @@
+{
+  "opencode.api.title": "API",
+  "opencode.api.subtitle": "Secrets stay on this machine.",
+  "opencode.api.baseUrl": "Base URL",
+  "opencode.api.apiKey": "API key",
+  "opencode.api.apiKeyOptional": "Optional",
+  "opencode.api.model": "Model",
+  "opencode.api.modelOptional": "Optional",
+  "opencode.api.showKey": "Show",
+  "opencode.api.hideKey": "Hide",
+  "opencode.api.save": "Save",
+  "opencode.api.ready": "Configured",
+  "opencode.api.saveFailed": "Could not save. Try again.",
+  "opencode.api.neededTitle": "Set up API",
+  "opencode.api.neededBody": "Enter a base URL ending in /v1."
+}

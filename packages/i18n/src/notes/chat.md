@@ -1,0 +1,38 @@
+# chat
+
+- 来自 `chat.header.newBusy`：拒绝指向已位于对话输入框中的 Stop 按钮；工具提示只能装文本，不能装按钮。
+- 来自 `chat.newChat.confirm.title`：说明丢失了什么、保留了什么，并且不承诺能找回旧对话。
+- 来自 `chat.composer.effort.default`：对话输入框的控制行。`default` 不是一个级别：它清除 Onlook 的选择，让用户自己的设置重新生效。
+- 来自 `chat.composer.effort.ultra`：只有部分 ChatGPT 模型提供的推理级别。这里没有标签的级别会显示其原始值。
+- 来自 `chat.composer.menu.heading`：两个菜单的可见标题。它们与上面的 `*.menu.label` 对相互独立，后者只被屏幕阅读器读取。
+- 来自 `chat.composer.mode.menu.heading`：视力正常用户读到的标题，也是屏幕阅读器听到的名称，如同上面模型菜单的那一对。
+- 来自 `chat.usage.label`：对话输入框的上下文和套餐用量表。圆环显示上下文窗口有多满。套餐的用量限制尚未上报，因此应用中最不显示那些行。
+- 来自 `chat.usage.consequence.warn`：两种状态共用的一条指示，以用户获得什么来表述。开始新对话是给模型更多空间的唯一方式；绝不承诺历史会被保留。
+- 来自 `chat.attach.pickerTitle`：图片附件。每条失败语句都指名文件：选中多个文件时，每个失败的文件被指名，而其它文件仍会附加。
+- 来自 `chat.skills.noMatch`：弹出层说明四种情况中哪种成立，而不是显示为空。
+- 来自 `chat.frame.remove`：对话输入框中的画框芯片。芯片的标签是画框自己的名称；没有名称的画框使用 `sidebar.frame.untitled`。
+- 来自 `chat.element.staleHint`：在元素已消失以及相近元素使匹配不安全时都会显示，因此它两者都不声称。
+- 来自 `chat.refusal.countCap`：在选择更多元素被拒绝时显示，位于气泡的条带或对话输入框中。每条必须在一行内适配 280px 气泡的条带。
+- 来自 `chat.composer.disconnected`：说“智能体”，不说“Claude”：这些也会在 ChatGPT 会话中显示。
+- 来自 `chat.error.reason.apiError`：失败的轮次用来说什么，替代“出了点问题”。两个智能体都可能产生这些，因此服务错误命名智能体，而不是公司。
+- 来自 `chat.failureLine.overloaded`：运行中轮次上的通知。它不给计数或限制；旁边的轮次计时器显示它已等待多久。
+- 来自 `chat.delivery.waiting`：智能体仍在工作时发送的消息上的芯片。已投递的消息不显示芯片，因此没有“delivered”键。
+- 来自 `chat.pen.working`：与上面的投递芯片分开；两者可以同时在屏幕上。
+- 来自 `chat.tool.verb.read.running`：工具动词，每对的两半：每个动词两个键，而不是一个带时态标志的模板，因为进行时不是后缀的语言无法由该标志服务。`{target}` 是动词作用的对象（文件名、命令的描述、“2 条命令”），以更淡的墨色绘制；把它放在句子需要的地方。当调用没有目标时，该槽位连同旁边的空格一起省略。
+- 来自 `chat.tool.row.failed`：长破折号是字符串的一部分——该行追加它时不带自己的分隔符。
+- 来自 `chat.tool.line.searchCode.running`：每个工具一行，用平实的话，每对的两半。`{target}` 的用法同上。在窄面板中每行都是一行，超出边缘以省略号截断，因此更短的措辞能让整行可读。
+- 来自 `chat.setup.running`：项目对话中配置提示词的行。`{repo}` 是文件夹的名称，绘制为芯片。
+- 来自 `chat.turn.waitingSkip`：`{skip}` 是链接 `chat.turn.skip`，已经翻译；把它放在句子需要的地方。
+- 来自 `chat.composer.modelEffort`：编辑器的模型按钮：模型名称及其为它选择的推理级别，即 `chat.composer.effort.*` 中的一个词，日语将其渲染为单个字符如 低、中、高。并排时，「Opus 5.5 中」读起来像“在 Opus 5.5 内”或“Opus 5.5 进行中”，因此日语不能保持英文的形状：它把该级别标记为模型的设置，如 {model}（{effort}）。
+- 来自 `chat.codex.notRunning`：上面的行已显示 `discarded` 芯片，因此这一行只给出原因。
+- 来自 `chat.codex.cannotContinue`：位于恢复的消息下方，那些消息仍在屏幕上：它标记 ChatGPT 对它们的记忆在哪里结束。
+- 来自 `chat.codex.cannotContinueAfterPrompt`：同样的丢失，但启动期间发送的提示词已在该行上方：那一条会打开新对话。
+- 来自 `chat.frameLink.gone`：指向不在此画布上的画框的链接。平实地说明，因为点击后没反应会被读成应用坏了。它覆盖所有原因，这些原因对读者来说看起来一样。
+- 来自 `chat.workingRow.doneGeneric`：工作行：一眼就能看出有轮次正在运行，以及完成后该看哪里。`working`/`done` 恰好命名一个画框；`Many` 对覆盖一个以上。
+- 来自 `chat.tool.row.commandsRan.running`：智能体连续运行多条命令的行。`{target}` 装入 `chat.tool.row.commandCount`（“2 条命令”），即本语言的词，因此按这些词而非名称加空格。
+- 来自 `chat.tool.row.stepsFailed`：折叠的一串步骤中有些失败时显示的一行。`{count}` 是运行了多少步骤，总是两个或更多，`{failed}` 是其中多少个失败，可以是一个。单步的运行改为显示该步骤自己的行，因此 `{count}` 永远不需要单数形式。`chat.tool.row.stepsRunningFailed` 是后续步骤仍在进行时的同一行，其占位符装入同样的两个数字。
+- 来自 `chat.tipsPill.label`：打开 Tips 指南（`tips.*`）；它使用与该指南相同的“提示”一词。
+- 来自 `chat.connectors.handoff`：连接器行下方的行，该行的工具位于用户的 Claude 账户中，在浏览器登录打开时显示。`{connector}` 装入该行显示的名称，一个拉丁产品名（精选行上的“Mobbin”，其他工具下的“claude.ai Linear”），因此按名称加空格。旁边该行的状态已说明登录在哪里，因此这一行说明它无法说明的两件事：工具在哪里管理，以及回来就够了，因为 Onlook 返回时会再次检查连接器，无需重启。
+- 来自 `chat.connectors.menu.heading`：对话面板中连接器菜单的标题。`{agent}` 装入模型菜单所显示的智能体产品名，“Claude”或“ChatGPT”，用拉丁字母；其下的列表是该智能体自己的连接器。
+- 来自 `chat.connectors.menu.otherMore`：跟在“其他工具”行提示的前三个工具名之后，并统计其余。`{count}` 是一个数字。
+- 来自 `chat.connectors.state.awaitingSignIn`：连接器行的状态，当其在浏览器中等待登录时。它与工具名称共享一条窄行，后者保留自己的空间：过长而超出其份额的状态会换到第二行并让行变高。几个字符，风格与旁边的状态一致，不是指示。

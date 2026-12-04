@@ -1,0 +1,16 @@
+{
+  "opencode.api.title": "API",
+  "opencode.api.subtitle": "キーはこの端末にのみ保存されます。",
+  "opencode.api.baseUrl": "ベース URL",
+  "opencode.api.apiKey": "API キー",
+  "opencode.api.apiKeyOptional": "任意",
+  "opencode.api.model": "モデル",
+  "opencode.api.modelOptional": "任意",
+  "opencode.api.showKey": "表示",
+  "opencode.api.hideKey": "非表示",
+  "opencode.api.save": "保存",
+  "opencode.api.ready": "設定済み",
+  "opencode.api.saveFailed": "保存に失敗しました。再試行してください。",
+  "opencode.api.neededTitle": "API を設定",
+  "opencode.api.neededBody": "/v1 で終わるベース URL を入力してください。"
+}
