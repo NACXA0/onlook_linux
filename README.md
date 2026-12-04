@@ -1,10 +1,7 @@
-# Onlook Linux
+# Onlook linux版
 
-面向 **Ubuntu 26.04（amd64）** 的非官方 [Onlook](https://github.com/onlook-dev/onlook) 分支。
+源自 [Onlook](https://github.com/onlook-dev/onlook)
 
-Apache-2.0。上游的 LICENSE 与 NOTICE 均已保留。本项目与 Onlook 官方无关。
-
-## 为什么做这个
 
 AI 时代，很多人和项目倾向让 AI 直接产出 HTML 原型。体验过的人——尤其是非 UI/UX 设计师——大多会有同感：产出往往并不如意。根源在于 LLM 本身并不真正理解对象形与交互体验。
 
@@ -36,7 +33,7 @@ Onlook 正是这类工具，也是我所知道的做得不错、并且开源的�
 
 ## 安装
 
-如果你不想自己构建，直接下载发布页里构建好的 `.deb` 即可——开箱即用，无需 Claude / ChatGPT 账号。
+直接下载发布页里构建好的 `.deb` 即可——开箱即用，无需 Claude / ChatGPT 账号。
 
 ```bash
 sudo apt install ./onlook-linux-*-amd64.deb
